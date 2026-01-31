@@ -1,0 +1,239 @@
+/* ---------- RESET ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ---------- BODY ---------- */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #6b3479, #764ba2);
+    min-height: 100vh;
+    color: white;
+}
+
+/* ---------- NAVBAR ---------- */
+nav {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 18px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+}
+
+nav a {
+    color: #ffffff;
+    margin: 0 15px;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 8px 16px;
+    border-radius: 25px;
+    transition: all 0.4s ease;
+}
+
+/* ✨ Hover effect */
+nav a:hover {
+    background: linear-gradient(45deg, #ff6a00, #ee0979);
+    box-shadow: 0 0 15px rgba(255, 106, 0, 0.8);
+    transform: scale(1.1);
+}
+
+/* ---------- SECTION CARD ---------- */
+
+
+/* home page/
+/* Hero Section Layout */
+.hero{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 90vh;
+  padding: 50px;
+    background: linear-gradient(135deg, #da0e9d, #764ba2);
+  color: white;
+}
+
+/* Left photo */
+.hero-left img{
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid white;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Right text */
+.hero-right{
+  max-width: 500px;
+}
+
+.hero-right h1{
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero-right h2{
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.hero-right p{
+  font-size: 18px;
+}
+
+/* Mobile responsive */
+@media(max-width:768px){
+  .hero{
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+
+
+
+
+
+
+
+.biodata{ 
+    
+    
+    background: rgba(255, 255, 255, 0.12);
+    margin: 60px auto;
+    padding: 40px;
+    width: 80%;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    animation: fadeIn 1.2s ease;
+
+
+
+
+
+}
+
+
+
+
+
+
+section {
+    background: rgba(255, 255, 255, 0.12);
+    margin: 60px auto;
+    padding: 40px;
+    width: 80%;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    animation: fadeIn 1.2s ease;
+}
+
+/* ---------- HEADINGS ---------- */
+h1 {
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 20px;
+    background: linear-gradient(45deg, #7f24e0, #fb03de);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+.skills{background: rgba(255, 255, 255, 0.12);
+    margin: 60px auto;
+    padding: 40px;
+    width: 80%;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    animation: fadeIn 1.2s ease;
+
+}
+/* ---------- TEXT ---------- */
+p, li {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* ---------- LIST ---------- */
+ul {
+    margin-top: 20px;
+}
+
+li {
+    margin-bottom: 12px;
+    padding-left: 10px;
+    transition: 0.3s;
+}
+
+li:hover {
+    color: #ffdd00;
+    transform: translateX(10px);
+}
+
+
+
+
+.mycontact{
+    background: rgba(255, 255, 255, 0.12);
+    margin: 60px auto;
+    padding: 40px;
+    width: 80%;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    animation: fadeIn 1.2s ease;
+
+
+}
+/* ---------- ANIMATION ---------- */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ---------- MOBILE RESPONSIVE ---------- */
+@media (max-width: 768px) {
+    section {
+        width: 92%;
+        padding: 25px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px 6px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+}
+/* clickable cards */
+.card {
+  background: rgba(255,255,255,0.15);
+  padding: 20px;
+  border-radius: 15px;
+  margin: 15px 0;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  background: rgba(0,0,0,0.25);
+}
+
+/* links */
+.card a {
+  color: #ffd700;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
